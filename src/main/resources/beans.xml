@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="http://www.springframework.org/schema/beans
+		https://www.springframework.org/schema/beans/spring-beans.xsd">
+ <!--   <bean id="customer1" class="com.java.spring.bean.Customer">
+    </bean>
+    <bean id = "customer2" class="com.java.spring.bean.Customer">
+        <constructor-arg>
+            <value>1</value>
+        </constructor-arg>
+        <constructor-arg>
+            <value>customer1</value>
+        </constructor-arg>
+        <constructor-arg>
+            <value>customer1@gmail.com</value>
+        </constructor-arg>
+        <constructor-arg>
+            <value>987985465</value>
+        </constructor-arg>
+
+
+    </bean>
+    <bean id = "customer3" class="com.java.spring.bean.Customer">
+        <constructor-arg index="0" type="int" value="3"/>
+        <constructor-arg index="1" type="java.lang.String" value="customer3"/>
+        <constructor-arg index="2" type="java.lang.String" value="customer3@gmail.com"/>
+        <constructor-arg index="3" type="java.lang.String" value="987654876"/>
+    </bean>-->
+    <!--<bean id="customer4" class="com.java.spring.bean.Customer">
+            <constructor-arg index="0" type="com.java.spring.bean.Address" ref="shipping_address"/>
+    </bean>-->
+    <!--<bean id="customer5" class="com.java.spring.bean.Customer">
+        <constructor-arg index="0" type="java.util.List">
+            <list>
+                <ref bean="residentialAddress"/>
+                <ref bean="shipping_address"/>
+            </list>
+        </constructor-arg>
+    </bean>
+    <bean id="shipping_address" class="com.java.spring.bean.Address">
+        <constructor-arg index="0" type="java.lang.String" value="street1"/>
+        <constructor-arg index="1" type="java.lang.String" value="hyderabad"/>
+    </bean>
+    <bean id="residentialAddress" class="com.java.spring.bean.Address">
+        <constructor-arg index="0" type="java.lang.String" value="street2"/>
+        <constructor-arg index="1" type="java.lang.String" value="secunderabad"/>
+    </bean>-->
+    <!--<bean id="product1" class="com.java.spring.bean.Product">
+        <constructor-arg index="0" type="int" value="1"/>
+        <constructor-arg index="1" type="java.lang.String" value="Laptop"/>
+        <constructor-arg index="2" type="int" value="100000"/>
+    </bean>-->
+
+    <bean id="order1Details" class="com.java.spring.bean.Order">
+        <constructor-arg index="0" type="int" value="1"/>
+        <constructor-arg index="1" type="java.lang.String" value="UPI"/>
+    </bean>
+    <bean id="order2Details" class="com.java.spring.bean.Order">
+        <constructor-arg index="0" type="int" value="2"/>
+        <constructor-arg index="1" type="java.lang.String" value="Net Banking"/>
+    </bean>
+   <!-- <bean id="product2" class="com.java.spring.bean.Product">
+        <constructor-arg index="0" type="com.java.spring.bean.Order" ref="orderDetails"/>
+    </bean>-->
+    <bean id="product3" class="com.java.spring.bean.Product">
+        <constructor-arg index="0" type="java.util.List">
+            <list>
+                <ref bean="order1Details"/>
+                <ref bean="order2Details"/>
+            </list>
+        </constructor-arg>
+    </bean>
+
+
+
+
+</beans>
